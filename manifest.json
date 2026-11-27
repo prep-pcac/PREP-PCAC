@@ -1,0 +1,32 @@
+{
+  "name": "Prep PCAC — Polícia Civil do Acre 2026",
+  "short_name": "Prep PCAC",
+  "description": "Estudos, simulados e ranking para o concurso da Polícia Civil do Acre (IDECAN, edital 001/2026)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B2D5B",
+  "theme_color": "#0B2D5B",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
